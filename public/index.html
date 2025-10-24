@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Portal - Apply for Coverage</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Insurance Application Portal</h1>
+            <p>Complete the form below to apply for insurance coverage</p>
+        </header>
+
+        <form id="insuranceForm" class="insurance-form">
+            <div class="form-section">
+                <h2>Personal Information</h2>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name <span class="required">*</span></label>
+                    <input type="text" id="fullName" name="fullName" required>
+                    <span class="error-message" id="fullNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth <span class="required">*</span></label>
+                    <input type="date" id="dob" name="dob" required>
+                    <span class="error-message" id="dobError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender <span class="required">*</span></label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                        <option value="prefer-not-to-say">Prefer not to say</option>
+                    </select>
+                    <span class="error-message" id="genderError"></span>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Address Details</h2>
+
+                <div class="form-group">
+                    <label for="address">Street Address <span class="required">*</span></label>
+                    <input type="text" id="address" name="address" required>
+                    <span class="error-message" id="addressError"></span>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">City <span class="required">*</span></label>
+                        <input type="text" id="city" name="city" required>
+                        <span class="error-message" id="cityError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="state">State/Province <span class="required">*</span></label>
+                        <input type="text" id="state" name="state" required>
+                        <span class="error-message" id="stateError"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="postalCode">Postal Code <span class="required">*</span></label>
+                    <input type="text" id="postalCode" name="postalCode" required>
+                    <span class="error-message" id="postalCodeError"></span>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Insurance Details</h2>
+
+                <div class="form-group">
+                    <label for="policyType">Policy Type <span class="required">*</span></label>
+                    <select id="policyType" name="policyType" required>
+                        <option value="">Select Policy Type</option>
+                        <option value="auto">Auto Insurance</option>
+                        <option value="home">Home Insurance</option>
+                        <option value="life">Life Insurance</option>
+                        <option value="health">Health Insurance</option>
+                        <option value="business">Business Insurance</option>
+                    </select>
+                    <span class="error-message" id="policyTypeError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="coverageAmount">Desired Coverage Amount <span class="required">*</span></label>
+                    <select id="coverageAmount" name="coverageAmount" required>
+                        <option value="">Select Coverage Amount</option>
+                        <option value="50000">$50,000</option>
+                        <option value="100000">$100,000</option>
+                        <option value="250000">$250,000</option>
+                        <option value="500000">$500,000</option>
+                        <option value="1000000">$1,000,000+</option>
+                    </select>
+                    <span class="error-message" id="coverageAmountError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="previousInsurance">Do you have previous insurance? <span class="required">*</span></label>
+                    <select id="previousInsurance" name="previousInsurance" required>
+                        <option value="">Select Option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                    <span class="error-message" id="previousInsuranceError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="startDate">Desired Start Date <span class="required">*</span></label>
+                    <input type="date" id="startDate" name="startDate" required>
+                    <span class="error-message" id="startDateError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalInfo">Additional Information</label>
+                    <textarea id="additionalInfo" name="additionalInfo" rows="4" placeholder="Please provide any additional details that may help us process your application..."></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <span>I agree to the <a href="#" target="_blank">Terms and Conditions</a> and <a href="#" target="_blank">Privacy Policy</a> <span class="required">*</span></span>
+                    </label>
+                    <span class="error-message" id="termsError"></span>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit Application</button>
+                <button type="reset" class="btn btn-secondary">Reset Form</button>
+            </div>
+
+            <div id="successMessage" class="success-message" style="display: none;">
+                <p>Your insurance application has been submitted successfully! We will contact you within 24-48 hours.</p>
+            </div>
+
+            <div id="errorMessage" class="error-banner" style="display: none;">
+                <p>There was an error submitting your application. Please try again.</p>
+            </div>
+        </form>
+    </div>
+
+    <script src="js/form-validation.js"></script>
+</body>
+</html>
